@@ -20,6 +20,7 @@ dependencies:
   - openpyxl
   - plotly
   - ipykernel
+  - nbformat  # plotly needs it to render fig.show() in VS Code notebooks
   - pip
   - pip:
       - quantecon
